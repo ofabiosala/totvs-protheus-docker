@@ -1,0 +1,21 @@
+﻿# Ignorar arquivos de ambiente locais
+.env
+.github/
+.vscode/
+
+# Ignorar banco de dados local
+/db/data/
+/db/backups/
+
+# Ignorar os binarios e zips baixados
+/shared/
+/protheus_data/
+/includes/
+*.tar
+*.zip
+
+# Ignorar binarios extraidos localmente, preservando configuracoes
+/docker/licenseserver/*
+/docker/dbaccess/*
+/docker/appserver/*
+/docker/smartview/*

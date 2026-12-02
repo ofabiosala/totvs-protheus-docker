@@ -34,3 +34,28 @@ LINKS ÚTEIS
 ===========================================================================
 
 Usuário de Serviço: https://tdn.totvs.com/pages/releaseview.action?pageId=1072703211
+
+===========================================================================
+TRABALHANDO EM BRANCHS DIFERENTES (GIT)
+===========================================================================
+
+- Criar uma nova branch:
+
+git checkout -b {branch_name}
+
+- Alternar entre a nova branch e outra branch
+
+git checkout master
+git checkout main
+git checkout develop
+
+- "Sincronizar" a nova branch com a branch principal (master/main)
+
+# Garanta que está na branch
+git checkout {branch_name}
+
+# Traga as atualizações da master
+git rebase master
+
+# Traga as atualizações da main
+git rebase main
