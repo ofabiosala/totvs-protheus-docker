@@ -1,4 +1,4 @@
-﻿# Ignorar arquivos de ambiente locais
+# Ignorar arquivos de ambiente locais
 .env
 .github/
 .vscode/

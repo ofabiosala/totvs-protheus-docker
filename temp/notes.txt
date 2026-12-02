@@ -27,13 +27,14 @@ npm run build:prod
 COMO ACOMPANHAR EM TEMPO REAL OS LOGS DO APPSERVER?
 ===========================================================================
 
-docker exec -it tp-appserver tail -n 100 -f /totvs/protheus/bin/appserver/appserver.log
+docker exec -it tp-appserver tail -n 99999 -f /totvs/protheus/bin/appserver/appserver.log
 
 ===========================================================================
 LINKS ÚTEIS
 ===========================================================================
 
 Usuário de Serviço: https://tdn.totvs.com/pages/releaseview.action?pageId=1072703211
+<<<<<<< HEAD
 
 ===========================================================================
 TRABALHANDO EM BRANCHS DIFERENTES (GIT)
@@ -59,3 +60,5 @@ git rebase master
 
 # Traga as atualizações da main
 git rebase main
+=======
+>>>>>>> f8f397f9fb454c31222bbe841e19b487a0df5697
