@@ -34,7 +34,6 @@ LINKS ÚTEIS
 ===========================================================================
 
 Usuário de Serviço: https://tdn.totvs.com/pages/releaseview.action?pageId=1072703211
-<<<<<<< HEAD
 
 ===========================================================================
 TRABALHANDO EM BRANCHS DIFERENTES (GIT)
@@ -60,5 +59,12 @@ git rebase master
 
 # Traga as atualizações da main
 git rebase main
-=======
->>>>>>> f8f397f9fb454c31222bbe841e19b487a0df5697
+
+===========================================================================
+DEPENDÊNCIAS
+===========================================================================
+
+- Via DBAccess, atualizar a senha do ambiente "protheus", salvar e testar comunicação.
+- Atualizar o appserver.ini presente em "docker/appserver" pelo presente em "temp".
+- Ajustar o arquivo appserver.ini presente em "docker/licenseserver/bin/appserver", substituindo os valores "licenseservervirtual" por licenseserver.
+- Executar o comando "docker compose restart" via terminal.
