@@ -2,11 +2,9 @@
 .github/
 .vscode/
 
-/db/data/
-/db/backups/
-
 /config/*
 !/config/download.json
+/db/
 /shared/
 /protheus_data/
 /docker/
