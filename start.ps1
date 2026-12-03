@@ -239,36 +239,6 @@ CommLog=1
 UsageCount=1
 "@
 Set-Content -Path (Join-Path $PROJECT_ROOT "config/dbaccess/odbcinst.ini") -Value ($OdbcInstContent -replace "`r`n", "`n") -NoNewline -Encoding ASCII
-
-$DockerIgnoreContent = @"
-shared/
-*.tar
-*.zip
-.git/
-.env
-"@
-Set-Content -Path (Join-Path $PROJECT_ROOT ".dockerignore") -Value ($DockerIgnoreContent -replace "`r`n", "`n") -NoNewline -Encoding ASCII
-
-$GitIgnoreContent = @"
-.env
-/db/data/
-/db/backups/
-/shared/
-*.tar
-*.zip
-/docker/licenseserver/*
-!/docker/licenseserver/*.ini
-/docker/dbaccess/*
-!/docker/dbaccess/*.ini
-/docker/appserver/*
-!/docker/appserver/*.ini
-!/docker/appserver/apo/
-/docker/appserver/apo/*
-!/docker/appserver/apo/*.rpo
-/docker/smartview/*
-!/docker/smartview/*.ini
-"@
-Set-Content -Path (Join-Path $PROJECT_ROOT ".gitignore") -Value ($GitIgnoreContent -replace "`r`n", "`n") -NoNewline -Encoding ASCII
 Show-Success "Estrutura pronta."
 
 # ========================================================
